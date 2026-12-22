@@ -1,5 +1,6 @@
 {
     "broker":"broker.hivemq.com",
     "port":1883,
-    "topic":"IoT/Mus/led/set"
+    "topic_set":"IoT/Mus/led/set",
+    "topic_alert":"IoT/Mus/led/alert"
 }
